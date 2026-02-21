@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nusrat Kamal | CSE Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <div class="nav-logo">NK<span class="dot">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact" class="btn-nav">Contact</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()">&#9776;</div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg-text">CSE</div>
+    <div class="hero-content">
+      <p class="hero-tag">BSc 3rd Year · Computer Science & Engineering</p>
+      <h1 class="hero-name">Nusrat<br><em>Kamal</em></h1>
+      <p class="hero-desc">Turning logic into elegant solutions — I build web apps, explore algorithms, and learn something new every day.</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="#contact" class="btn-outline">Get in Touch</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span>3+</span><p>Projects</p></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span>3rd</span><p>Year Student</p></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span>5+</span><p>Technologies</p></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="code-card">
+        <div class="code-header">
+          <span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span>
+          <span class="file-name">hello.py</span>
+        </div>
+        <pre class="code-body"><span class="kw">def</span> <span class="fn">introduce</span>():
+    name   = <span class="str">"Nusrat"</span>
+    role   = <span class="str">"CSE Student"</span>
+    year   = <span class="num">3</span>
+    <span class="kw">return</span> {
+      <span class="str">"name"</span>: name,
+      <span class="str">"role"</span>: role,
+      <span class="str">"year"</span>: year,
+      <span class="str">"open_to"</span>: <span class="str">"opportunities"</span>
+    }
+
+introduce()</pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-label">// about me</div>
+      <div class="about-grid">
+        <div class="about-img-wrap">
+          <div class="about-img-placeholder">
+            <img src="nusrat kamal.jpeg" alt="Ayesha Rahman" />
+          </div>
+          <div class="about-badge">
+            <span>&#9679;</span> Available for Internship
+          </div>
+        </div>
+        <div class="about-text">
+          <h2 class="section-title">Hello, I'm <em>Nusrat Kamal</em></h2>
+          <p>I'm a passionate Computer Science and Engineering student currently in my 3rd year of BSc. I love solving real-world problems with clean, efficient code and have a strong foundation in data structures, algorithms, and full-stack development.</p>
+          <p>When I'm not coding, you'll find me reading tech blogs, contributing to open-source, or competing in hackathons. I thrive in collaborative environments and am always eager to learn new technologies.</p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <span class="hi-icon">&#127891;</span>
+              <div>
+                <strong>BSc in CSE</strong>
+                <p>3rd Year · CGPA 3.64</p>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <span class="hi-icon">&#128187;</span>
+              <div>
+                <strong>Full-Stack Learner</strong>
+                <p>Python · Java · Html . CSS</p>
+              </div>
+            </div>
+            <!-- <div class="highlight-item">
+              <span class="hi-icon">&#127942;</span>
+              <div>
+                <strong>Hackathon Enthusiast</strong>
+                <p>Regional Winner 2024</p>
+              </div>
+            </div> -->
+          </div>
+          <a href="#" class="btn-primary" style="display:inline-block;margin-top:1.5rem;">Download Resume</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-label">// skills</div>
+      <h2 class="section-title">Technical <em>Expertise</em></h2>
+      <div class="skills-grid">
+
+        <div class="skill-category">
+          <h3>Languages</h3>
+          <div class="skill-items">
+            <div class="skill-tag">Python</div>
+            <div class="skill-tag">C++</div>
+            <div class="skill-tag">JavaScript</div>
+            <div class="skill-tag">Java</div>
+            <div class="skill-tag">SQL</div>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3>Web & Frameworks</h3>
+          <div class="skill-items">
+            <div class="skill-tag">HTML/CSS</div>
+            <div class="skill-tag">React.js</div>
+            <div class="skill-tag">Django</div>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3>Tools & Platforms</h3>
+          <div class="skill-items">
+            <div class="skill-tag">Git & GitHub</div>
+            <div class="skill-tag">Latex</div>
+            <div class="skill-tag">VS Code</div>
+            <div class="skill-tag">Oracle</div>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3>CS Fundamentals</h3>
+          <div class="skill-items">
+            <div class="skill-tag">Data Structures</div>
+            <div class="skill-tag">Algorithms</div>
+            <div class="skill-tag">OOP</div>
+            <div class="skill-tag">DBMS</div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="proficiency">
+        <h3>Proficiency</h3>
+        <div class="prof-bars">
+          <div class="prof-item">
+            <div class="prof-label"><span>Python</span><span>90%</span></div>
+            <div class="prof-bar"><div class="prof-fill" style="width:90%"></div></div>
+          </div>
+          <div class="prof-item">
+            <div class="prof-label"><span>Java</span><span>70%</span></div>
+            <div class="prof-bar"><div class="prof-fill" style="width:70%"></div></div>
+          </div>
+          <div class="prof-item">
+            <div class="prof-label"><span>C++</span><span>80%</span></div>
+            <div class="prof-bar"><div class="prof-fill" style="width:80%"></div></div>
+          </div>
+          <!-- <div class="prof-item">
+            <div class="prof-label"><span>React.js</span><span>65%</span></div>
+            <div class="prof-bar"><div class="prof-fill" style="width:65%"></div></div>
+          </div> -->
+          <div class="prof-item">
+            <div class="prof-label"><span>SQL / DBMS</span><span>75%</span></div>
+            <div class="prof-bar"><div class="prof-fill" style="width:75%"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-label">// projects</div>
+      <h2 class="section-title">Things I've <em>Built</em></h2>
+      <div class="projects-grid">
+
+        <div class="project-card featured">
+          <div class="project-header">
+            <span class="project-num">01</span>
+            <div class="project-links">
+              <a href="#" title="GitHub">&#60;/&#62;</a>
+              <a href="#" title="Live">&#8599;</a>
+            </div>
+          </div>
+          <h3>Elderly Care Monitoring System</h3>
+          <p>It's a database management system project.</p>
+          <div class="project-tech">
+            <span>Oracle</span><span>SQL</span>
+          </div>
+          <div class="project-badge">Featured</div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-num">02</span>
+            <div class="project-links">
+              <a href="#">&#60;/&#62;</a>
+              <a href="#">&#8599;</a>
+            </div>
+          </div>
+          <h3>Hotel Management System</h3>
+          <p>It's a Hotel Management System Apps to manage basic hotel management operation.</p>
+          <div class="project-tech">
+            <span>Java</span><span>MySQL</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-num">04</span>
+            <div class="project-links">
+              <a href="#">&#60;/&#62;</a>
+              <a href="#">&#8599;</a>
+            </div>
+          </div>
+          <h3>Presenttation Slide Using Latex</h3>
+          <p>This presentation was based on juvenile delinquency.</p>
+          <div class="project-tech">
+            <span>Latex</span><span>Overleaf</span>
+          </div>
+        </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="education section" id="education">
+    <div class="container">
+      <div class="section-label">// education</div>
+      <h2 class="section-title">Academic <em>Journey</em></h2>
+      <div class="timeline">
+
+        <div class="timeline-item active">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">2023 – Present</span>
+            <h3>BSc in Computer Science & Engineering</h3>
+            <p class="timeline-org">University Of Asia Pacific</p>
+            <p>Currently in 3rd Year. Relevant coursework: Data Structures, Algorithms, DBMS</p>
+            <div class="timeline-badge">CGPA: 3.64 / 4.00</div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">2019 – 2021</span>
+            <h3>Higher Secondary Certificate (HSC)</h3>
+            <p class="timeline-org">Adhyapak Abdul Majid College, Science Group</p>
+            <p>Focused on Mathematics, Physics, and Chemistry. Developed a strong analytical foundation.</p>
+            <div class="timeline-badge">GPA: 5.00 / 5.00</div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">2017 – 2019</span>
+            <h3>Secondary School Certificate (SSC)</h3>
+            <p class="timeline-org">Muradnagar Nurunnahar Girls' High School, Science Group</p>
+            <p>Excelled in sciences and mathematics. Participated in national science olympiad.</p>
+            <div class="timeline-badge">GPA: 5.00 / 5.00</div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="achievements">
+        <h3>Achievements & Certifications</h3>
+        <div class="achievement-grid">
+          <div class="achievement-card">
+            <span class="ach-icon">&#127942;</span>
+            <div>
+              <strong>Art Compettition Winner</strong>
+              <p>District Level Art Compettition 2014</p>
+            </div>
+          </div>
+          <div class="achievement-card">
+            <span class="ach-icon">&#128196;</span>
+            <div>
+              <strong>University Dean Award</strong>
+              <p>University Of Asia Pacific</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-label">// contact</div>
+      <h2 class="section-title">Let's <em>Connect</em></h2>
+      <p class="contact-sub">I'm open to internships, collaborations, and exciting opportunities. Feel free to reach out!</p>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <span class="c-icon">&#9993;</span>
+            <div>
+              <strong>Email</strong>
+              <p>nusratkamal4017@gmail.com</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="c-icon">&#127760;</span>
+            <div>
+              <strong>Location</strong>
+              <p>Dhaka, Bangladesh</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="c-icon">&#128101;</span>
+            <div>
+              <strong>LinkedIn</strong>
+              <p>linkedin.com/in/nusrat-kamal</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="c-icon">&#128187;</span>
+            <div>
+              <strong>GitHub</strong>
+              <p>github.com/Nusrat220</p>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" onsubmit="handleSubmit(event)">
+          <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="john@example.com" required />
+          </div>
+          <div class="form-group">
+            <label>Subject</label>
+            <input type="text" placeholder="Internship Opportunity" />
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea rows="5" placeholder="Hi Nusrat Kamal, I'd love to discuss..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary" style="width:100%;justify-content:center;">Send Message &#10148;</button>
+          <div class="form-success" id="formSuccess">&#10003; Message sent successfully!</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">NK<span class="dot">.</span></div>
+      <p>Designed & Built by <em>Nusrat Kamal</em> · 2024</p>
+      <div class="footer-links">
+        <a href="https://github.com/Nusrat220" target="_blank" rel="noopener noreferrer">
+          GitHub
+        </a>
+        <a href="#">LinkedIn</a>
+        <a href="#">Twitter</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.querySelector('.nav-links').classList.toggle('open');
+    }
+    function handleSubmit(e) {
+      e.preventDefault();
+      document.getElementById('formSuccess').style.display = 'block';
+      e.target.reset();
+      setTimeout(() => document.getElementById('formSuccess').style.display = 'none', 4000);
+    }
+    // Active nav on scroll
+    const sections = document.querySelectorAll('section[id]');
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(s => {
+        if (window.scrollY >= s.offsetTop - 80) current = s.getAttribute('id');
+      });
+      document.querySelectorAll('.nav-links a').forEach(a => {
+        a.classList.remove('active');
+        if (a.getAttribute('href') === '#' + current) a.classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>
